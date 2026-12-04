@@ -1,0 +1,2917 @@
+{
+  "source": "recetario-v1",
+  "count": 23,
+  "recipes": [
+    {
+      "seed_no": 1,
+      "seed_label": "1",
+      "title": "Pollo con garbanzos",
+      "status": "own",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "training",
+        "sick",
+        "batch",
+        "freezer"
+      ],
+      "time_minutes": 75,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "pollo",
+          "name": "pollo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "garbanzos",
+          "name": "garbanzos",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "muchos ajos",
+          "name": "ajos",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "hojas de laurel",
+          "name": "hojas de laurel",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "azafrán o cúrcuma",
+          "name": "azafrán o cúrcuma",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "aceite",
+          "name": "aceite",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Salpimentar el pollo.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "En una olla con aceite, echar todos los ajos, las especias, el laurel y el pollo, y dorar.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Cuando esté dorado, añadir los garbanzos y agua.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Dejar al menos una hora, hasta que coja sabor y el pollo quede blando.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 2,
+      "seed_label": "2",
+      "title": "Pollo con patatas de la Safta",
+      "status": "completed",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "training",
+        "sick",
+        "batch"
+      ],
+      "time_minutes": 75,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": "Pasos (añadidos, corregir con los de la Safta)",
+      "open_question": "¿el limón va en zumo, en rodajas o es limón encurtido?",
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "pollo",
+          "name": "pollo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "patatas",
+          "name": "patatas",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": true
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "limón",
+          "name": "limón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "muchos ajos",
+          "name": "ajos",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "hojas de laurel",
+          "name": "hojas de laurel",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "azafrán o cúrcuma",
+          "name": "azafrán o cúrcuma",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "aceite",
+          "name": "aceite",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Salpimentar el pollo y dorarlo en aceite con los ajos, las especias y el laurel.",
+          "added_by_ai": true
+        },
+        {
+          "position": 1,
+          "text": "Añadir las patatas en trozos grandes, el zumo del limón y agua hasta casi cubrir.",
+          "added_by_ai": true
+        },
+        {
+          "position": 2,
+          "text": "Fuego medio 45-60 min, hasta que la patata esté tierna y el caldo reducido.",
+          "added_by_ai": true
+        }
+      ]
+    },
+    {
+      "seed_no": 3,
+      "seed_label": "3",
+      "title": "Salmón con tomate, pimiento y limón encurtido",
+      "status": "completed",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "training",
+        "diet",
+        "quick"
+      ],
+      "time_minutes": 25,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": "Pasos (añadidos)",
+      "open_question": "¿sartén o horno?",
+      "uses_seed_nos": [
+        23
+      ],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "salmón",
+          "name": "salmón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "aceite",
+          "name": "aceite",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "paprika",
+          "name": "paprika",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "mucho ajo",
+          "name": "ajo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "cilantro",
+          "name": "cilantro",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "limón encurtido (receta B)",
+          "name": "limón encurtido",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "medio pimiento rojo fresco",
+          "name": "pimiento rojo fresco",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "unos 4 tomates pequeños",
+          "name": "4 tomates pequeños",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Sofreír en aceite el ajo y el pimiento en tiras.",
+          "added_by_ai": true
+        },
+        {
+          "position": 1,
+          "text": "Añadir el tomate troceado, la paprika y la sal, unos 10 min hasta que haga salsa.",
+          "added_by_ai": true
+        },
+        {
+          "position": 2,
+          "text": "Poner el salmón encima con trocitos de limón encurtido, tapar y cocinar 8-10 min.",
+          "added_by_ai": true
+        },
+        {
+          "position": 3,
+          "text": "Terminar con cilantro fresco.",
+          "added_by_ai": true
+        }
+      ]
+    },
+    {
+      "seed_no": 4,
+      "seed_label": "4",
+      "title": "Shakshuka",
+      "status": "completed",
+      "meal_types": [
+        "dinner",
+        "brunch"
+      ],
+      "tags": [
+        "diet",
+        "training"
+      ],
+      "time_minutes": 40,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "tomate triturado de bote",
+          "name": "tomate triturado de bote",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "mucha paprika",
+          "name": "paprika",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "1 cucharada de azúcar",
+          "name": "azúcar",
+          "quantity": 1,
+          "unit": "cucharada",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "1 cucharadita de sal",
+          "name": "sal",
+          "quantity": 1,
+          "unit": "cucharadita",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "mucho ajo",
+          "name": "ajo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "pimiento rojo y verde",
+          "name": "pimiento rojo y verde",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "tomate concentrado",
+          "name": "tomate concentrado",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "aceite",
+          "name": "aceite",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "huevos",
+          "name": "huevos",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": true
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Cortar en cuadraditos los pimientos rojo y verde.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Cocinar el tomate triturado con la paprika, el azúcar, la sal, el ajo y los pimientos.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Cuando ya no quede agua, echar el tomate concentrado y un chorro de aceite.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Mover hasta que se empiece a pegar.",
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "text": "Hacer huecos, cascar los huevos, tapar 5-8 min hasta que cuaje la clara.",
+          "added_by_ai": true
+        }
+      ]
+    },
+    {
+      "seed_no": 5,
+      "seed_label": "5",
+      "title": "Rollo de calabacín",
+      "status": "draft",
+      "meal_types": [
+        "dinner"
+      ],
+      "tags": [
+        "diet"
+      ],
+      "time_minutes": 40,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": "¿masa de calabacín al horno o láminas enrolladas?",
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "2 calabacines",
+          "name": "calabacines",
+          "quantity": 2,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "3 huevos",
+          "name": "huevos",
+          "quantity": 3,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "50 g de queso rallado",
+          "name": "queso rallado",
+          "quantity": 50,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": "Relleno",
+          "raw": "queso crema o fresco",
+          "name": "queso crema o fresco",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": "Relleno",
+          "raw": "pavo o atún",
+          "name": "pavo o atún",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": "Relleno",
+          "raw": "rúcula",
+          "name": "rúcula",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Rallar el calabacín, salar y escurrir bien apretando con un trapo.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Mezclar con los huevos, el queso y la pimienta; extender fino en bandeja con papel de horno.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Hornear a 200 °C unos 20 min y dejar templar.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Untar el relleno, enrollar con ayuda del papel y enfriar en la nevera antes de cortar.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 6,
+      "seed_label": "6",
+      "title": "Croquetas",
+      "status": "draft",
+      "meal_types": [
+        "dinner",
+        "snack"
+      ],
+      "tags": [
+        "batch",
+        "freezer"
+      ],
+      "time_minutes": 90,
+      "time_note": "+ reposo",
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": "¿de qué las haces normalmente?",
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "80 g mantequilla o aceite",
+          "name": "mantequilla o aceite",
+          "quantity": 80,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "90 g harina",
+          "name": "harina",
+          "quantity": 90,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "1 l leche",
+          "name": "leche",
+          "quantity": 1,
+          "unit": "l",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "1 cebolla pequeña",
+          "name": "cebolla pequeña",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "200 g pollo o jamón picado",
+          "name": "pollo o jamón picado",
+          "quantity": 200,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "nuez moscada",
+          "name": "nuez moscada",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": "Rebozado",
+          "raw": "huevo y pan rallado",
+          "name": "huevo y pan rallado",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Pochar la cebolla muy picada en la mantequilla y añadir el pollo o jamón.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Añadir la harina y tostarla 2 min.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Echar la leche caliente poco a poco sin dejar de mover, unos 15 min, hasta que la masa se despegue.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Enfriar en la nevera al menos 4 h.",
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "text": "Formar, pasar por huevo y pan rallado, y freír. Se congelan crudas ya rebozadas.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 7,
+      "seed_label": "7",
+      "title": "Tallarines con curry y pimiento",
+      "status": "draft",
+      "meal_types": [
+        "lunch"
+      ],
+      "tags": [
+        "training",
+        "quick"
+      ],
+      "time_minutes": 25,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "tallarines",
+          "name": "tallarines",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "1 pimiento rojo",
+          "name": "pimiento rojo",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "1 cebolla",
+          "name": "cebolla",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "2 ajos",
+          "name": "ajos",
+          "quantity": 2,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "1-2 cucharadas de curry",
+          "name": "curry",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "200 ml de leche de coco o nata",
+          "name": "leche de coco o nata",
+          "quantity": 200,
+          "unit": "ml",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "pollo en tiras (opcional)",
+          "name": "pollo en tiras",
+          "quantity": null,
+          "unit": null,
+          "optional": true,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Cocer los tallarines.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Saltear la cebolla, el ajo y el pimiento en tiras. Añadir el pollo si se usa.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Añadir el curry, rehogar 1 min y echar la leche de coco. Espesar 5 min.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Mezclar con la pasta.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 8,
+      "seed_label": "8",
+      "title": "Quesadillas",
+      "status": "completed",
+      "meal_types": [
+        "dinner"
+      ],
+      "tags": [
+        "quick"
+      ],
+      "time_minutes": 25,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": "¿\"amarilla\" es cúrcuma? ¿Llevan proteína?",
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "tortillas de trigo",
+          "name": "tortillas de trigo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": true
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "queso para fundir",
+          "name": "queso para fundir",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": true
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "cebolla",
+          "name": "cebolla",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "pimientos",
+          "name": "pimientos",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "ajo",
+          "name": "ajo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "tomate concentrado",
+          "name": "tomate concentrado",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "picante",
+          "name": "picante",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 9,
+          "group_name": null,
+          "raw": "pimentón",
+          "name": "pimentón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 10,
+          "group_name": null,
+          "raw": "\"amarilla\"",
+          "name": "\"amarilla\"",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Sofreír la cebolla, los pimientos y el ajo con el tomate concentrado y las especias.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Poner el sofrito y el queso sobre media tortilla, doblar y dorar en sartén por los dos lados.",
+          "added_by_ai": true
+        }
+      ]
+    },
+    {
+      "seed_no": 9,
+      "seed_label": "9",
+      "title": "Carrilleras guisadas",
+      "status": "draft",
+      "meal_types": [
+        "lunch"
+      ],
+      "tags": [
+        "sick",
+        "batch",
+        "freezer"
+      ],
+      "time_minutes": 180,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "1 kg carrilleras de cerdo o ternera",
+          "name": "carrilleras de cerdo o ternera",
+          "quantity": 1,
+          "unit": "kg",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "1 cebolla",
+          "name": "cebolla",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "2 zanahorias",
+          "name": "zanahorias",
+          "quantity": 2,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "1 pimiento",
+          "name": "pimiento",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "3 ajos",
+          "name": "ajos",
+          "quantity": 3,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "250 ml vino tinto",
+          "name": "vino tinto",
+          "quantity": 250,
+          "unit": "ml",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "caldo o agua",
+          "name": "caldo o agua",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "laurel",
+          "name": "laurel",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 9,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 10,
+          "group_name": null,
+          "raw": "harina",
+          "name": "harina",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Salpimentar y enharinar las carrilleras, dorarlas y reservar.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "En el mismo aceite pochar la verdura picada con el ajo y el laurel.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Volver a poner la carne, echar el vino y evaporar el alcohol.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Cubrir con caldo y cocinar a fuego suave 2 h 30 (45 min en olla exprés).",
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "text": "Triturar la salsa si se quiere fina.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 10,
+      "seed_label": "10",
+      "title": "Ptitim al horno con pollo y verduras",
+      "status": "own",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "training",
+        "batch"
+      ],
+      "time_minutes": 55,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "ptitim (couscous de grano grande)",
+          "name": "ptitim",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "1-2 cucharadas de tomate concentrado",
+          "name": "tomate concentrado",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "perejil o cilantro",
+          "name": "perejil o cilantro",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "especias de Israel",
+          "name": "especias de israel",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "paprika",
+          "name": "paprika",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "picante",
+          "name": "picante",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "pollo en dados",
+          "name": "pollo en dados",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 9,
+          "group_name": null,
+          "raw": "cebolla",
+          "name": "cebolla",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 10,
+          "group_name": null,
+          "raw": "calabacín o champiñones",
+          "name": "calabacín o champiñones",
+          "quantity": null,
+          "unit": null,
+          "optional": true,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Hornear la verdura con las especias en recipiente de cristal, unos 20 min.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Añadir el resto de ingredientes con agua y volver al horno unos 30 min.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Se puede tapar los primeros 20 min con papel vegetal humedecido para que no se queme.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 11,
+      "seed_label": "11",
+      "title": "Ptitim en olla con pollo",
+      "status": "own",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "training",
+        "sick",
+        "batch"
+      ],
+      "time_minutes": 35,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "ptitim",
+          "name": "ptitim",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "cebolla",
+          "name": "cebolla",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "ajo",
+          "name": "ajo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "pollo",
+          "name": "pollo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "laurel",
+          "name": "laurel",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "cúrcuma",
+          "name": "cúrcuma",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "comino",
+          "name": "comino",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 9,
+          "group_name": null,
+          "raw": "paprika picante",
+          "name": "paprika picante",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 10,
+          "group_name": null,
+          "raw": "caldo de pollo",
+          "name": "caldo de pollo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Saltear el ajo y la cebolla finita con un par de hojas de laurel.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Añadir todas las especias.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Incorporar el pollo y después el ptitim.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Cubrir con el caldo, y más agua si hace falta, hasta que esté hecho.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 12,
+      "seed_label": "12",
+      "title": "Noodles salteados",
+      "status": "own",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "tags": [
+        "training",
+        "quick"
+      ],
+      "time_minutes": 25,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "noodles",
+          "name": "noodles",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "brócoli",
+          "name": "brócoli",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "champiñones",
+          "name": "champiñones",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "cebolla",
+          "name": "cebolla",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "ajo",
+          "name": "ajo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "soja",
+          "name": "soja",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "picante",
+          "name": "picante",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "carne o pollo",
+          "name": "carne o pollo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "maicena",
+          "name": "maicena",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Mezclar en un bol la soja, el picante, unos ajos machacados y la maicena.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Hacer las verduras en sartén y retirarlas.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Hacer la carne y, a la vez, cocer los noodles.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Con la carne dorada, añadir la salsa y dejar unos minutos.",
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "text": "Añadir las verduras y, un par de minutos después, los noodles.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 13,
+      "seed_label": "13",
+      "title": "Pasta con ajo al horno",
+      "status": "own",
+      "meal_types": [
+        "lunch"
+      ],
+      "tags": [
+        "training",
+        "batch"
+      ],
+      "time_minutes": 50,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "pasta",
+          "name": "pasta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "tomate concentrado",
+          "name": "tomate concentrado",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "1 cabeza de ajo",
+          "name": "ajo",
+          "quantity": 1,
+          "unit": "cabeza",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "cebolla",
+          "name": "cebolla",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "perejil",
+          "name": "perejil",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "cilantro o albahaca",
+          "name": "cilantro o albahaca",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "pimienta",
+          "name": "pimienta",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "pimentón",
+          "name": "pimentón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 9,
+          "group_name": null,
+          "raw": "aceite",
+          "name": "aceite",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Hornear la cebolla con las especias y el tomate.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "A la vez, hornear la cabeza de ajo con aceite y sal, envuelta en aluminio, a 180 °C de 30 a 50 min.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Mezclar ambos con la pasta cocida y meter un rato más al horno.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 14,
+      "seed_label": "14",
+      "title": "Pita",
+      "status": "draft",
+      "meal_types": [
+        "side",
+        "snack"
+      ],
+      "tags": [
+        "batch",
+        "freezer"
+      ],
+      "time_minutes": 120,
+      "time_note": "con levado",
+      "servings": "8 uds",
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "500 g harina",
+          "name": "harina",
+          "quantity": 500,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "300 ml agua templada",
+          "name": "agua templada",
+          "quantity": 300,
+          "unit": "ml",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "7 g levadura seca",
+          "name": "levadura seca",
+          "quantity": 7,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "1 cucharadita azúcar",
+          "name": "azúcar",
+          "quantity": 1,
+          "unit": "cucharadita",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "10 g sal",
+          "name": "sal",
+          "quantity": 10,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "2 cucharadas aceite",
+          "name": "aceite",
+          "quantity": 2,
+          "unit": "cucharadas",
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Mezclar todo y amasar 10 min hasta que quede liso.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Levar tapado 1 h, hasta que doble.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Dividir en 8 bolas y estirar en discos de medio centímetro.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Hornear a 250 °C, en lo más alto, 4-5 min, hasta que se inflen.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 15,
+      "seed_label": "15",
+      "title": "Focaccia",
+      "status": "draft",
+      "meal_types": [
+        "side",
+        "snack"
+      ],
+      "tags": [
+        "batch",
+        "freezer"
+      ],
+      "time_minutes": 180,
+      "time_note": "con levado",
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "500 g harina",
+          "name": "harina",
+          "quantity": 500,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "400 ml agua",
+          "name": "agua",
+          "quantity": 400,
+          "unit": "ml",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "7 g levadura seca",
+          "name": "levadura seca",
+          "quantity": 7,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "10 g sal",
+          "name": "sal",
+          "quantity": 10,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "aceite de oliva abundante",
+          "name": "aceite de oliva abundante",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "sal en escamas",
+          "name": "sal en escamas",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "romero",
+          "name": "romero",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Mezclar harina, agua, levadura y sal (masa muy húmeda, sin amasar).",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Levar tapado 2 h, con 2-3 pliegues durante la primera hora.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Pasar a bandeja bien aceitada, estirar con los dedos y dejar 30 min más.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Hundir los dedos para hacer hoyos, regar con aceite, sal en escamas y romero.",
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "text": "Hornear a 220 °C unos 25 min.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 16,
+      "seed_label": "16",
+      "title": "Mermelada de pimientos",
+      "status": "own",
+      "meal_types": [
+        "side",
+        "snack"
+      ],
+      "tags": [
+        "diet",
+        "batch"
+      ],
+      "time_minutes": 60,
+      "time_note": "+ 1 día escurrir",
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": "la nota decía \"center\"; se puso aceite, ¿es eso?",
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "pimientos rojos y verdes",
+          "name": "pimientos rojos y verdes",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "ajos",
+          "name": "ajos",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "limón",
+          "name": "limón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "aceite",
+          "name": "aceite",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "vinagre",
+          "name": "vinagre",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Partir los pimientos por la mitad, piel hacia arriba sobre papel de aluminio, a 240 °C solo calor arriba.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Cuando la piel esté negra, sacar y envolver en el aluminio. Reposar 1 h.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Pelar y escurrir un día entero.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Cortar en tiras.",
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "text": "Mezclar con ajos machacados, un chorro de limón, aceite, sal y un poco de vinagre para conservar.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 17,
+      "seed_label": "17",
+      "title": "Ensalada de berenjena",
+      "status": "own",
+      "meal_types": [
+        "side",
+        "snack"
+      ],
+      "tags": [
+        "batch"
+      ],
+      "time_minutes": 30,
+      "time_note": "+ 1 día escurrir",
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "berenjena",
+          "name": "berenjena",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "ajo",
+          "name": "ajo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "pimiento rojo",
+          "name": "pimiento rojo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "vinagre de manzana",
+          "name": "vinagre de manzana",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "pimentón",
+          "name": "pimentón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "comino",
+          "name": "comino",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "aceite para freír",
+          "name": "aceite para freír",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Cortar la berenjena en cuadraditos y freír.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Dejar escurrir un día.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Cortar el pimiento muy pequeño y machacar el ajo.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Mezclar todo con sal, pimentón, comino y vinagre de manzana (sin pasarse).",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 18,
+      "seed_label": "18",
+      "title": "Ensalada de pimientos",
+      "status": "own",
+      "meal_types": [
+        "side",
+        "snack"
+      ],
+      "tags": [
+        "diet",
+        "batch"
+      ],
+      "time_minutes": 90,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": "casi igual que la 16; ¿unirlas en una receta con dos variantes?",
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "pimientos",
+          "name": "pimientos",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "ajo",
+          "name": "ajo",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "aceite",
+          "name": "aceite",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "limón",
+          "name": "limón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Partir los pimientos por la mitad y ponerlos boca abajo con fuego fuerte por arriba.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Cuando estén negros, sacarlos y enfriar envueltos en el mismo aluminio.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Pelar, escurrir y cortar.",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Mezclar con ajo, sal, aceite y limón.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 19,
+      "seed_label": "19",
+      "title": "Hummus",
+      "status": "draft",
+      "meal_types": [
+        "snack"
+      ],
+      "tags": [
+        "diet",
+        "training",
+        "batch"
+      ],
+      "time_minutes": 10,
+      "time_note": null,
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "400 g garbanzos cocidos (reservar líquido)",
+          "name": "garbanzos cocidos",
+          "quantity": 400,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "2 cucharadas tahini",
+          "name": "tahini",
+          "quantity": 2,
+          "unit": "cucharadas",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "zumo de 1 limón",
+          "name": "zumo de 1 limón",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "1 ajo",
+          "name": "ajo",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "comino",
+          "name": "comino",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "aceite de oliva",
+          "name": "aceite de oliva",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "pimentón para servir",
+          "name": "pimentón para servir",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Triturar los garbanzos con tahini, limón, ajo, comino y sal.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Añadir agua muy fría o líquido de los garbanzos hasta que quede cremoso.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Servir con aceite y pimentón.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 20,
+      "seed_label": "20",
+      "title": "Cookies",
+      "status": "draft",
+      "meal_types": [
+        "dessert"
+      ],
+      "tags": [
+        "freezer"
+      ],
+      "time_minutes": 30,
+      "time_note": null,
+      "servings": "~15 uds",
+      "source_url": null,
+      "summary": null,
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "115 g mantequilla blanda",
+          "name": "mantequilla blanda",
+          "quantity": 115,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "100 g azúcar moreno",
+          "name": "azúcar moreno",
+          "quantity": 100,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "50 g azúcar blanco",
+          "name": "azúcar blanco",
+          "quantity": 50,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "1 huevo",
+          "name": "huevo",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "1 cucharadita vainilla",
+          "name": "vainilla",
+          "quantity": 1,
+          "unit": "cucharadita",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "200 g harina",
+          "name": "harina",
+          "quantity": 200,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "½ cucharadita bicarbonato",
+          "name": "bicarbonato",
+          "quantity": 0.5,
+          "unit": "cucharadita",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "pizca de sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "150 g pepitas de chocolate",
+          "name": "pepitas de chocolate",
+          "quantity": 150,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Batir la mantequilla con los dos azúcares, añadir el huevo y la vainilla.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Añadir harina, bicarbonato y sal, y después el chocolate.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Enfriar la masa 30 min (o congelarla en bolas).",
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "text": "Hornear bolas separadas a 180 °C 10-12 min. Salen blandas y endurecen al enfriar.",
+          "added_by_ai": false
+        }
+      ]
+    },
+    {
+      "seed_no": 21,
+      "seed_label": "21",
+      "title": "Brownie",
+      "status": "web",
+      "meal_types": [
+        "dessert"
+      ],
+      "tags": [
+        "freezer"
+      ],
+      "time_minutes": 40,
+      "time_note": null,
+      "servings": "8-10 raciones",
+      "source_url": "https://saboresymomentos.es/el-brownie-perfecto/",
+      "summary": "fundir chocolate con mantequilla; batir huevos con azúcar hasta que blanqueen; unir con movimientos envolventes; añadir harina tamizada con la sal (y nueces). Hornear a 170 °C, arriba y abajo sin ventilador, 25-30 min. Cortar templado.",
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "180 g chocolate 55 % (o mitad 55 % y mitad 70 %)",
+          "name": "chocolate 55 %",
+          "quantity": 180,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "120 g mantequilla sin sal",
+          "name": "mantequilla sin sal",
+          "quantity": 120,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "80 g harina",
+          "name": "harina",
+          "quantity": 80,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "180 g azúcar",
+          "name": "azúcar",
+          "quantity": 180,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "3 huevos a temperatura ambiente",
+          "name": "huevos a temperatura ambiente",
+          "quantity": 3,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "pizca de sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "50 g nueces",
+          "name": "nueces",
+          "quantity": 50,
+          "unit": "g",
+          "optional": true,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "1 cucharadita vainilla",
+          "name": "vainilla",
+          "quantity": 1,
+          "unit": "cucharadita",
+          "optional": true,
+          "added_by_ai": false
+        }
+      ],
+      "steps": []
+    },
+    {
+      "seed_no": 22,
+      "seed_label": "22",
+      "title": "Bizcocho de limón sin yogur",
+      "status": "web",
+      "meal_types": [
+        "dessert"
+      ],
+      "tags": [
+        "freezer"
+      ],
+      "time_minutes": 65,
+      "time_note": null,
+      "servings": null,
+      "source_url": "https://elcocinerocasero.com/receta/bizcocho-de-limon-sin-yogur",
+      "summary": "montar las claras con la sal y la mitad del azúcar; batir yemas con el resto del azúcar y la ralladura, añadir mantequilla, zumo y leche; incorporar harina con levadura y luego las claras con movimientos envolventes. Molde redondo 20-24 cm. Horno 10 min a 190 °C y luego 25-30 min a 170 °C, sin abrir la puerta al principio.",
+      "notes": null,
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "4 huevos grandes",
+          "name": "huevos grandes",
+          "quantity": 4,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "250 g harina",
+          "name": "harina",
+          "quantity": 250,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "1 limón grande (ralladura y zumo)",
+          "name": "limón grande",
+          "quantity": 1,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 3,
+          "group_name": null,
+          "raw": "100 g leche",
+          "name": "leche",
+          "quantity": 100,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 4,
+          "group_name": null,
+          "raw": "150 g azúcar",
+          "name": "azúcar",
+          "quantity": 150,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 5,
+          "group_name": null,
+          "raw": "100 g mantequilla en pomada",
+          "name": "mantequilla en pomada",
+          "quantity": 100,
+          "unit": "g",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 6,
+          "group_name": null,
+          "raw": "1 sobre levadura",
+          "name": "levadura",
+          "quantity": 1,
+          "unit": "sobre",
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 7,
+          "group_name": null,
+          "raw": "pizca de sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 8,
+          "group_name": null,
+          "raw": "azúcar glas",
+          "name": "azúcar glas",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": []
+    },
+    {
+      "seed_no": 23,
+      "seed_label": "B",
+      "title": "Limón encurtido",
+      "status": "own",
+      "meal_types": [
+        "pantry"
+      ],
+      "tags": [],
+      "time_minutes": 15,
+      "time_note": "+ 1 mes",
+      "servings": null,
+      "source_url": null,
+      "summary": null,
+      "notes": "Se usa en: salmón (3)",
+      "open_question": null,
+      "uses_seed_nos": [],
+      "ingredients": [
+        {
+          "position": 0,
+          "group_name": null,
+          "raw": "limones",
+          "name": "limones",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "group_name": null,
+          "raw": "mucha sal",
+          "name": "sal",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "group_name": null,
+          "raw": "zumo de 2 limones",
+          "name": "zumo de 2 limones",
+          "quantity": null,
+          "unit": null,
+          "optional": false,
+          "added_by_ai": false
+        }
+      ],
+      "steps": [
+        {
+          "position": 0,
+          "text": "Partir los limones en 4 y cubrir con mucha sal.",
+          "added_by_ai": false
+        },
+        {
+          "position": 1,
+          "text": "Meterlos en un bote de cristal y rellenar con el zumo de 2 limones.",
+          "added_by_ai": false
+        },
+        {
+          "position": 2,
+          "text": "Dejar fuera de la nevera hasta que se curen, aproximadamente un mes.",
+          "added_by_ai": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Config mínima para el CLI de Supabase en local. En el proyecto remoto el registro se desactiva en el panel
+# (ver supabase/README.md). No poner secretos aquí.
+project_id = "recetario"
+
+[auth]
+enable_signup = false
+
+[functions.ai-inspire]
+verify_jwt = true

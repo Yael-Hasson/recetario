@@ -1,0 +1,77 @@
+[
+  {
+    "seed_no": 1,
+    "title": "Pollo con garbanzos",
+    "status": "own",
+    "meal_types": ["lunch", "dinner"],
+    "tags": ["training", "sick", "batch", "freezer"],
+    "time_minutes": 75,
+    "ingredients": [
+      { "raw": "pollo", "name": "pollo" },
+      { "raw": "garbanzos", "name": "garbanzos" },
+      { "raw": "muchos ajos", "name": "ajos" },
+      { "raw": "hojas de laurel", "name": "laurel" },
+      { "raw": "azafrán o cúrcuma", "name": "cúrcuma" },
+      { "raw": "pimienta", "name": "pimienta" },
+      { "raw": "sal", "name": "sal" },
+      { "raw": "aceite", "name": "aceite" }
+    ],
+    "steps": [
+      { "text": "Salpimentar el pollo." },
+      { "text": "En una olla con aceite, echar todos los ajos, las especias, el laurel y el pollo, y dorar." },
+      { "text": "Cuando esté dorado, añadir los garbanzos y agua." },
+      { "text": "Dejar al menos una hora, hasta que coja sabor y el pollo quede blando." }
+    ]
+  },
+  {
+    "seed_no": 3,
+    "title": "Salmón con tomate, pimiento y limón encurtido",
+    "status": "completed",
+    "meal_types": ["lunch", "dinner"],
+    "tags": ["training", "diet", "quick"],
+    "time_minutes": 25,
+    "open_question": "¿Sartén o horno?",
+    "ingredients": [
+      { "raw": "salmón", "name": "salmón" },
+      { "raw": "aceite", "name": "aceite" },
+      { "raw": "paprika", "name": "paprika" },
+      { "raw": "sal", "name": "sal" },
+      { "raw": "mucho ajo", "name": "ajo" },
+      { "raw": "cilantro", "name": "cilantro" },
+      { "raw": "limón encurtido", "name": "limón encurtido" },
+      { "raw": "medio pimiento rojo fresco", "name": "pimiento rojo" },
+      { "raw": "unos 4 tomates pequeños", "name": "tomate" }
+    ],
+    "steps": [
+      { "text": "Sofreír en aceite el ajo y el pimiento en tiras.", "added_by_ai": true },
+      { "text": "Añadir el tomate troceado, la paprika y la sal, unos 10 min hasta que haga salsa.", "added_by_ai": true },
+      { "text": "Poner el salmón encima con trocitos de limón encurtido, tapar y cocinar 8-10 min.", "added_by_ai": true },
+      { "text": "Terminar con cilantro fresco.", "added_by_ai": true }
+    ]
+  },
+  {
+    "seed_no": 5,
+    "title": "Rollo de calabacín",
+    "status": "draft",
+    "meal_types": ["dinner"],
+    "tags": ["diet"],
+    "time_minutes": 40,
+    "open_question": "¿Masa de calabacín al horno o láminas enrolladas?",
+    "ingredients": [
+      { "raw": "2 calabacines", "name": "calabacín" },
+      { "raw": "3 huevos", "name": "huevos" },
+      { "raw": "50 g de queso rallado", "name": "queso rallado" },
+      { "raw": "sal", "name": "sal" },
+      { "raw": "pimienta", "name": "pimienta" },
+      { "raw": "queso crema o fresco", "name": "queso crema", "group_name": "Relleno" },
+      { "raw": "pavo o atún", "name": "pavo", "group_name": "Relleno" },
+      { "raw": "rúcula", "name": "rúcula", "group_name": "Relleno" }
+    ],
+    "steps": [
+      { "text": "Rallar el calabacín, salar y escurrir bien apretando con un trapo." },
+      { "text": "Mezclar con los huevos, el queso y la pimienta; extender fino en bandeja con papel de horno." },
+      { "text": "Hornear a 200 °C unos 20 min y dejar templar." },
+      { "text": "Untar el relleno, enrollar con ayuda del papel y enfriar en la nevera antes de cortar." }
+    ]
+  }
+]
