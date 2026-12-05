@@ -1,6 +1,7 @@
 import { Platform } from 'react-native';
 import minimal from './seed-minimo.json';
 import { normalizeSeed } from './seed';
+import { publicAsset } from '@/lib/baseUrl';
 import type { Recipe } from './types';
 
 export type SeedResult = { recipes: Recipe[]; source: 'full' | 'minimal' };
@@ -13,7 +14,7 @@ export type SeedResult = { recipes: Recipe[]; source: 'full' | 'minimal' };
 export async function loadSeed(): Promise<SeedResult> {
   if (Platform.OS === 'web' && typeof fetch === 'function') {
     try {
-      const res = await fetch('/recetas-semilla.json', { cache: 'no-cache' });
+      const res = await fetch(publicAsset('recetas-semilla.json'), { cache: 'no-cache' });
       if (res.ok) {
         const recipes = normalizeSeed(await res.json());
         if (recipes.length > 0) return { recipes, source: 'full' };

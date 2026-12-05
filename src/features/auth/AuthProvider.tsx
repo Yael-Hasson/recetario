@@ -1,6 +1,7 @@
 import type { Session } from '@supabase/supabase-js';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Platform } from 'react-native';
+import { getBaseUrl } from '@/lib/baseUrl';
 import { getSupabase, isSupabaseConfigured } from '@/lib/supabase';
 
 type AuthContextValue = {
@@ -42,7 +43,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       email: email.trim(),
       options: {
         shouldCreateUser: false,
-        emailRedirectTo: Platform.OS === 'web' && typeof window !== 'undefined' ? window.location.origin : undefined,
+        emailRedirectTo: Platform.OS === 'web' && typeof window !== 'undefined' ? window.location.origin + getBaseUrl() + '/' : undefined,
       },
     });
     if (error) throw error;

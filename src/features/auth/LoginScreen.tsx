@@ -6,7 +6,9 @@ import { authErrorKey, isCompleteOtp, isValidEmail, normalizeOtp } from '@/featu
 import { space } from '@/theme';
 import { useAuth } from './AuthProvider';
 
-/** Magic link por email + código de 6 dígitos (para PWA en iOS). Sin registro público. */
+/** Magic link por email. El campo de código de 6 dígitos sigue implementado; para recuperarlo pon SHOW_CODE_INPUT = true. */
+const SHOW_CODE_INPUT = false;
+
 export function LoginScreen() {
   const { sendLink, verifyCode } = useAuth();
   const [email, setEmail] = useState('');
@@ -67,9 +69,9 @@ export function LoginScreen() {
         disabled={busy || email.trim() === ''}
         onPress={() => void send()}
       />
-      {sent ? (
+      {sent ? <InfoBanner message={t('auth.sent', { email: email.trim() })} icon="mail" /> : null}
+      {sent && SHOW_CODE_INPUT ? (
         <>
-          <InfoBanner message={t('auth.sent', { email: email.trim() })} icon="mail" />
           <TextField
             label={t('auth.code')}
             value={code}

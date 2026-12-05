@@ -9,7 +9,7 @@
     "prestart": "npm run seed:sync",
     "web": "expo start --web",
     "preweb": "npm run seed:sync",
-    "export:web": "expo export --platform web",
+    "export:web": "expo export --platform web && node scripts/postexport-web.js",
     "preexport:web": "npm run seed:sync",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
