@@ -57,3 +57,10 @@ Errores: 400 `invalid_json` / `invalid_input`; 401 `unauthorized`; 405; 429 `dai
 - `ai_usage` y `ai_cache`: RLS sin políticas y `revoke` a `anon`/`authenticated`; las funciones de cuota solo ejecutables por `service_role`.
 - `save_recipe(recipe jsonb)` es SECURITY INVOKER (respeta RLS).
 - Las etiquetas, momentos y estados se validan con CHECK; añadir una etiqueta nueva requiere una migración que amplíe la lista.
+
+## 6. Conectar la app (cliente)
+1. Copia `.env.example` a `.env` y rellena `EXPO_PUBLIC_SUPABASE_URL` y `EXPO_PUBLIC_SUPABASE_ANON_KEY` (solo la anon key; jamás la service role). Reinicia `expo start` / vuelve a hacer `export:web` (las `EXPO_PUBLIC_*` se incrustan al compilar).
+2. Sin esas variables la app sigue en modo local (sin login, datos en el dispositivo). Con ellas, exige sesión.
+3. Login: email -> magic link y código de 6 dígitos (para PWA en iOS, donde el enlace abre Safari y no la PWA). `shouldCreateUser: false`: solo entran usuarios creados en el panel. En el email-template de Auth incluye `{{ .Token }}` para que llegue el código.
+4. Datos locales: no se suben desde la app. Con base vacía, carga la semilla con `scripts/load-seed.mjs` (sección 3). Las recetas creadas/editadas solo en local se pierden al pasar a cuenta; usa "Exportar" del Perfil antes si hay algo que conservar.
+5. En modo cuenta "Volver a la semilla" no se muestra (la semilla es del script) y `proposalCount` se guarda solo en el dispositivo (no existe en el esquema).

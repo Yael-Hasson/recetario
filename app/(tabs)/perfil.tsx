@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText, BottomSheet, Button, Chip, ErrorBanner, InfoBanner, Screen, TextField } from '@/components';
+import { useAuth } from '@/features/auth/AuthProvider';
+import { isRemote } from '@/features/data/repositories';
+import { dataErrorKey } from '@/features/supabase/errors';
 import { useData } from '@/features/data/DataProvider';
 import { exportRecipes } from '@/features/data/exportData';
 import { GOALS, type Goal } from '@/config/goals';
@@ -17,6 +20,8 @@ export default function ProfileScreen() {
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const { enabled, email, signOut } = useAuth();
+  const [signOutError, setSignOutError] = useState<string | null>(null);
   const [exportError, setExportError] = useState(false);
 
   const update = async (next: typeof profile) => {
@@ -152,7 +157,7 @@ export default function ProfileScreen() {
       <AppText variant="cardTitle" accessibilityRole="header" style={styles.section}>
         {t('profile.data')}
       </AppText>
-      <InfoBanner message={t('profile.localNote')} />
+      <InfoBanner message={t(isRemote ? 'profile.syncNote' : 'profile.localNote')} />
       {exportError ? <ErrorBanner message={t('error.generic')} /> : null}
       <Button
         label={t('profile.export', { n: recipes.length })}
@@ -162,13 +167,34 @@ export default function ProfileScreen() {
           exportRecipes(recipes).catch(() => setExportError(true));
         }}
       />
-      <Button
-        label={t('profile.reset')}
-        variant="text"
-        height={48}
-        style={styles.gapTop}
-        onPress={() => setConfirmReset(true)}
-      />
+      {isRemote ? null : (
+        <Button
+          label={t('profile.reset')}
+          variant="text"
+          height={48}
+          style={styles.gapTop}
+          onPress={() => setConfirmReset(true)}
+        />
+      )}
+      {enabled ? (
+        <>
+          <AppText variant="cardTitle" accessibilityRole="header" style={styles.section}>
+            {t('auth.account')}
+          </AppText>
+          <AppText muted style={styles.help}>
+            {t('auth.signedInAs', { email: email ?? '' })}
+          </AppText>
+          {signOutError ? <ErrorBanner message={signOutError} /> : null}
+          <Button
+            label={t('auth.signOut')}
+            variant="secondary"
+            onPress={() => {
+              setSignOutError(null);
+              signOut().catch((e) => setSignOutError(t(dataErrorKey(e))));
+            }}
+          />
+        </>
+      ) : null}
       <AppText variant="secondary" muted style={styles.gapTop}>
         {t('profile.version', { v: '0.1.0' })}
       </AppText>
