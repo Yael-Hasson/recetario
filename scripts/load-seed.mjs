@@ -36,7 +36,8 @@ async function api(path, { method = 'GET', body, prefer } = {}) {
     body: body ? JSON.stringify(body) : undefined,
   });
   if (!res.ok) throw new Error(`${method} ${path} -> ${res.status} ${await res.text()}`);
-  return res.status === 204 ? null : res.json();
+  const text = await res.text();
+  return text ? JSON.parse(text) : null;
 }
 
 const existing = await api(`/recipes?select=id,seed_no&user_id=eq.${SEED_USER_ID}&seed_no=not.is.null`);
